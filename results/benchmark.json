@@ -1,0 +1,26 @@
+{
+  "cnn": {
+    "parameters": 53793,
+    "size_kb": 220,
+    "cpu_seconds_per_1000_meters": 0.533,
+    "meters_per_second": 1876
+  },
+  "bilstm": {
+    "parameters": 90753,
+    "size_kb": 361,
+    "cpu_seconds_per_1000_meters": 0.36,
+    "meters_per_second": 2779
+  },
+  "hybrid": {
+    "parameters": 73218,
+    "size_kb": 296,
+    "cpu_seconds_per_1000_meters": 0.451,
+    "meters_per_second": 2216
+  },
+  "transformer": {
+    "parameters": 82241,
+    "size_kb": 331,
+    "cpu_seconds_per_1000_meters": 0.079,
+    "meters_per_second": 12637
+  }
+}

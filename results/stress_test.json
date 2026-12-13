@@ -1,0 +1,106 @@
+{
+  "meters": 5000,
+  "theft": 150,
+  "models": {
+    "baseline": {
+      "precision": 1.0,
+      "recall": 0.3867,
+      "f1": 0.5577,
+      "roc_auc": 0.9933,
+      "pr_auc": 0.8509,
+      "accuracy": 0.9816,
+      "threshold": 0.9963,
+      "TP": 58,
+      "FP": 0,
+      "FN": 92,
+      "TN": 4850,
+      "recall_by_theft_type": {
+        "GRADUAL_DRIFT": 0.053,
+        "INTERMITTENT_TAMPER": 0.925,
+        "NIGHT_BYPASS": 0.481,
+        "PARTIAL_BYPASS": 0.133
+      },
+      "thieves_in_top_150": 108
+    },
+    "cnn": {
+      "precision": 0.9604,
+      "recall": 0.6467,
+      "f1": 0.7729,
+      "roc_auc": 0.9937,
+      "pr_auc": 0.913,
+      "accuracy": 0.9886,
+      "threshold": 0.4849,
+      "TP": 97,
+      "FP": 4,
+      "FN": 53,
+      "TN": 4846,
+      "recall_by_theft_type": {
+        "GRADUAL_DRIFT": 0.237,
+        "INTERMITTENT_TAMPER": 1.0,
+        "NIGHT_BYPASS": 1.0,
+        "PARTIAL_BYPASS": 0.467
+      },
+      "thieves_in_top_150": 124
+    },
+    "bilstm": {
+      "precision": 0.9605,
+      "recall": 0.4867,
+      "f1": 0.646,
+      "roc_auc": 0.9916,
+      "pr_auc": 0.8186,
+      "accuracy": 0.984,
+      "threshold": 0.9886,
+      "TP": 73,
+      "FP": 3,
+      "FN": 77,
+      "TN": 4847,
+      "recall_by_theft_type": {
+        "GRADUAL_DRIFT": 0.026,
+        "INTERMITTENT_TAMPER": 0.9,
+        "NIGHT_BYPASS": 1.0,
+        "PARTIAL_BYPASS": 0.2
+      },
+      "thieves_in_top_150": 98
+    },
+    "hybrid": {
+      "precision": 1.0,
+      "recall": 0.5133,
+      "f1": 0.6784,
+      "roc_auc": 0.9926,
+      "pr_auc": 0.8473,
+      "accuracy": 0.9854,
+      "threshold": 0.9896,
+      "TP": 77,
+      "FP": 0,
+      "FN": 73,
+      "TN": 4850,
+      "recall_by_theft_type": {
+        "GRADUAL_DRIFT": 0.132,
+        "INTERMITTENT_TAMPER": 0.9,
+        "NIGHT_BYPASS": 1.0,
+        "PARTIAL_BYPASS": 0.2
+      },
+      "thieves_in_top_150": 107
+    },
+    "transformer": {
+      "precision": 0.5,
+      "recall": 0.86,
+      "f1": 0.6324,
+      "roc_auc": 0.9863,
+      "pr_auc": 0.5873,
+      "accuracy": 0.97,
+      "threshold": 0.9735,
+      "TP": 129,
+      "FP": 129,
+      "FN": 21,
+      "TN": 4721,
+      "recall_by_theft_type": {
+        "GRADUAL_DRIFT": 0.789,
+        "INTERMITTENT_TAMPER": 0.825,
+        "NIGHT_BYPASS": 0.926,
+        "PARTIAL_BYPASS": 0.911
+      },
+      "thieves_in_top_150": 87
+    }
+  }
+}

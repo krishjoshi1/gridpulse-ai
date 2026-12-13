@@ -1,0 +1,11 @@
+# large or regenerable data (only the small demo sample is committed)
+data/*
+!data/demo/
+results/pred_*.npz
+results/stress_*.npy
+results/training_log.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

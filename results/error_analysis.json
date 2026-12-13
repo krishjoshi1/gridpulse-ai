@@ -1,0 +1,487 @@
+{
+  "baseline": {
+    "recall_by_theft_type": {
+      "GRADUAL_DRIFT": [
+        9,
+        21
+      ],
+      "INTERMITTENT_TAMPER": [
+        31,
+        31
+      ],
+      "NIGHT_BYPASS": [
+        21,
+        22
+      ],
+      "PARTIAL_BYPASS": [
+        33,
+        38
+      ]
+    },
+    "false_alarms_by_honest_behaviour": {
+      "ORDINARY": [
+        0,
+        1838
+      ],
+      "OCCUPANCY_INCREASE": [
+        0,
+        56
+      ],
+      "ROOFTOP_SOLAR": [
+        1,
+        66
+      ],
+      "VACATION": [
+        0,
+        178
+      ]
+    },
+    "missed_meters": [
+      {
+        "meter_id": "MTR010207",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 189
+      },
+      {
+        "meter_id": "MTR005345",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 186
+      },
+      {
+        "meter_id": "MTR003021",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 259
+      },
+      {
+        "meter_id": "MTR006784",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 165
+      },
+      {
+        "meter_id": "MTR006885",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 255
+      },
+      {
+        "meter_id": "MTR001240",
+        "type": "NIGHT_BYPASS",
+        "onset_day": 132
+      },
+      {
+        "meter_id": "MTR011466",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 201
+      },
+      {
+        "meter_id": "MTR002831",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 265
+      },
+      {
+        "meter_id": "MTR008866",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 193
+      },
+      {
+        "meter_id": "MTR006676",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 173
+      },
+      {
+        "meter_id": "MTR013450",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 150
+      },
+      {
+        "meter_id": "MTR005829",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 194
+      },
+      {
+        "meter_id": "MTR009859",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 190
+      },
+      {
+        "meter_id": "MTR008458",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 243
+      },
+      {
+        "meter_id": "MTR014906",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 202
+      },
+      {
+        "meter_id": "MTR000359",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 251
+      },
+      {
+        "meter_id": "MTR002343",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 101
+      },
+      {
+        "meter_id": "MTR011442",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 258
+      }
+    ]
+  },
+  "cnn": {
+    "recall_by_theft_type": {
+      "GRADUAL_DRIFT": [
+        19,
+        21
+      ],
+      "INTERMITTENT_TAMPER": [
+        31,
+        31
+      ],
+      "NIGHT_BYPASS": [
+        22,
+        22
+      ],
+      "PARTIAL_BYPASS": [
+        37,
+        38
+      ]
+    },
+    "false_alarms_by_honest_behaviour": {
+      "ORDINARY": [
+        0,
+        1838
+      ],
+      "OCCUPANCY_INCREASE": [
+        0,
+        56
+      ],
+      "ROOFTOP_SOLAR": [
+        4,
+        66
+      ],
+      "VACATION": [
+        0,
+        178
+      ]
+    },
+    "missed_meters": [
+      {
+        "meter_id": "MTR003021",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 259
+      },
+      {
+        "meter_id": "MTR011466",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 201
+      },
+      {
+        "meter_id": "MTR008866",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 193
+      }
+    ]
+  },
+  "bilstm": {
+    "recall_by_theft_type": {
+      "GRADUAL_DRIFT": [
+        12,
+        21
+      ],
+      "INTERMITTENT_TAMPER": [
+        31,
+        31
+      ],
+      "NIGHT_BYPASS": [
+        22,
+        22
+      ],
+      "PARTIAL_BYPASS": [
+        36,
+        38
+      ]
+    },
+    "false_alarms_by_honest_behaviour": {
+      "ORDINARY": [
+        0,
+        1838
+      ],
+      "OCCUPANCY_INCREASE": [
+        0,
+        56
+      ],
+      "ROOFTOP_SOLAR": [
+        1,
+        66
+      ],
+      "VACATION": [
+        0,
+        178
+      ]
+    },
+    "missed_meters": [
+      {
+        "meter_id": "MTR010207",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 189
+      },
+      {
+        "meter_id": "MTR005345",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 186
+      },
+      {
+        "meter_id": "MTR003021",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 259
+      },
+      {
+        "meter_id": "MTR006784",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 165
+      },
+      {
+        "meter_id": "MTR011466",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 201
+      },
+      {
+        "meter_id": "MTR008866",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 193
+      },
+      {
+        "meter_id": "MTR009859",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 190
+      },
+      {
+        "meter_id": "MTR014906",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 202
+      },
+      {
+        "meter_id": "MTR002343",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 101
+      },
+      {
+        "meter_id": "MTR006667",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 111
+      },
+      {
+        "meter_id": "MTR011442",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 258
+      }
+    ]
+  },
+  "hybrid": {
+    "recall_by_theft_type": {
+      "GRADUAL_DRIFT": [
+        10,
+        21
+      ],
+      "INTERMITTENT_TAMPER": [
+        31,
+        31
+      ],
+      "NIGHT_BYPASS": [
+        22,
+        22
+      ],
+      "PARTIAL_BYPASS": [
+        36,
+        38
+      ]
+    },
+    "false_alarms_by_honest_behaviour": {
+      "ORDINARY": [
+        0,
+        1838
+      ],
+      "OCCUPANCY_INCREASE": [
+        0,
+        56
+      ],
+      "ROOFTOP_SOLAR": [
+        0,
+        66
+      ],
+      "VACATION": [
+        0,
+        178
+      ]
+    },
+    "missed_meters": [
+      {
+        "meter_id": "MTR010207",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 189
+      },
+      {
+        "meter_id": "MTR005345",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 186
+      },
+      {
+        "meter_id": "MTR003021",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 259
+      },
+      {
+        "meter_id": "MTR006784",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 165
+      },
+      {
+        "meter_id": "MTR006885",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 255
+      },
+      {
+        "meter_id": "MTR011466",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 201
+      },
+      {
+        "meter_id": "MTR002831",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 265
+      },
+      {
+        "meter_id": "MTR008866",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 193
+      },
+      {
+        "meter_id": "MTR006676",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 173
+      },
+      {
+        "meter_id": "MTR000359",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 251
+      },
+      {
+        "meter_id": "MTR002343",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 101
+      },
+      {
+        "meter_id": "MTR006667",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 111
+      },
+      {
+        "meter_id": "MTR011442",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 258
+      }
+    ]
+  },
+  "transformer": {
+    "recall_by_theft_type": {
+      "GRADUAL_DRIFT": [
+        12,
+        21
+      ],
+      "INTERMITTENT_TAMPER": [
+        31,
+        31
+      ],
+      "NIGHT_BYPASS": [
+        22,
+        22
+      ],
+      "PARTIAL_BYPASS": [
+        35,
+        38
+      ]
+    },
+    "false_alarms_by_honest_behaviour": {
+      "ORDINARY": [
+        0,
+        1838
+      ],
+      "OCCUPANCY_INCREASE": [
+        0,
+        56
+      ],
+      "ROOFTOP_SOLAR": [
+        2,
+        66
+      ],
+      "VACATION": [
+        0,
+        178
+      ]
+    },
+    "missed_meters": [
+      {
+        "meter_id": "MTR010207",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 189
+      },
+      {
+        "meter_id": "MTR005345",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 186
+      },
+      {
+        "meter_id": "MTR003021",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 259
+      },
+      {
+        "meter_id": "MTR006784",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 165
+      },
+      {
+        "meter_id": "MTR011466",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 201
+      },
+      {
+        "meter_id": "MTR008866",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 193
+      },
+      {
+        "meter_id": "MTR006676",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 173
+      },
+      {
+        "meter_id": "MTR000371",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 127
+      },
+      {
+        "meter_id": "MTR014906",
+        "type": "PARTIAL_BYPASS",
+        "onset_day": 202
+      },
+      {
+        "meter_id": "MTR002343",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 101
+      },
+      {
+        "meter_id": "MTR006667",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 111
+      },
+      {
+        "meter_id": "MTR011442",
+        "type": "GRADUAL_DRIFT",
+        "onset_day": 258
+      }
+    ]
+  }
+}

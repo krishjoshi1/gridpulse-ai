@@ -1,0 +1,29 @@
+{
+  "model": "baseline",
+  "validation": {
+    "precision": 1.0,
+    "recall": 0.9204,
+    "f1": 0.9585,
+    "roc_auc": 0.9995,
+    "pr_auc": 0.9918,
+    "accuracy": 0.996,
+    "threshold": 0.9963,
+    "TP": 104,
+    "FP": 0,
+    "FN": 9,
+    "TN": 2137
+  },
+  "test": {
+    "precision": 0.9895,
+    "recall": 0.8393,
+    "f1": 0.9082,
+    "roc_auc": 0.9994,
+    "pr_auc": 0.9896,
+    "accuracy": 0.9916,
+    "threshold": 0.9963,
+    "TP": 94,
+    "FP": 1,
+    "FN": 18,
+    "TN": 2137
+  }
+}

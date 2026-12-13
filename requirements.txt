@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+pyspark>=4.0     # needs Java 17+
+torch>=2.4
+scikit-learn
+matplotlib
+streamlit
+altair

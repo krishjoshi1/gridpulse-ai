@@ -1,0 +1,181 @@
+{
+  "final_model": "cnn",
+  "test_meters": 2250,
+  "test_theft": 112,
+  "table": [
+    {
+      "model": "baseline",
+      "label": "Logistic Regression (baseline)",
+      "precision": 0.9895,
+      "recall": 0.8393,
+      "f1": 0.9082,
+      "roc_auc": 0.9994,
+      "pr_auc": 0.9896,
+      "accuracy": 0.9916,
+      "threshold": 0.9963,
+      "TP": 94,
+      "FP": 1,
+      "FN": 18,
+      "TN": 2137,
+      "validation_pr_auc": 0.9918,
+      "parameters": null,
+      "over_seeds": null
+    },
+    {
+      "model": "cnn",
+      "label": "1D-CNN",
+      "precision": 0.9646,
+      "recall": 0.9732,
+      "f1": 0.9689,
+      "roc_auc": 0.9998,
+      "pr_auc": 0.9955,
+      "accuracy": 0.9969,
+      "threshold": 0.4849,
+      "TP": 109,
+      "FP": 4,
+      "FN": 3,
+      "TN": 2134,
+      "validation_pr_auc": 0.9947,
+      "parameters": 53793,
+      "over_seeds": {
+        "precision": {
+          "mean": 0.9606,
+          "std": 0.0046
+        },
+        "recall": {
+          "mean": 0.9435,
+          "std": 0.021
+        },
+        "f1": {
+          "mean": 0.9519,
+          "std": 0.0122
+        },
+        "roc_auc": {
+          "mean": 0.9997,
+          "std": 0.0001
+        },
+        "pr_auc": {
+          "mean": 0.9937,
+          "std": 0.0013
+        }
+      }
+    },
+    {
+      "model": "bilstm",
+      "label": "BiLSTM",
+      "precision": 0.9902,
+      "recall": 0.9018,
+      "f1": 0.9439,
+      "roc_auc": 0.9996,
+      "pr_auc": 0.9928,
+      "accuracy": 0.9947,
+      "threshold": 0.9886,
+      "TP": 101,
+      "FP": 1,
+      "FN": 11,
+      "TN": 2137,
+      "validation_pr_auc": 0.9908,
+      "parameters": 90753,
+      "over_seeds": {
+        "precision": {
+          "mean": 0.9967,
+          "std": 0.0046
+        },
+        "recall": {
+          "mean": 0.878,
+          "std": 0.0168
+        },
+        "f1": {
+          "mean": 0.9334,
+          "std": 0.0074
+        },
+        "roc_auc": {
+          "mean": 0.9996,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 0.9934,
+          "std": 0.0009
+        }
+      }
+    },
+    {
+      "model": "hybrid",
+      "label": "CNN + BiLSTM + Attention",
+      "precision": 1.0,
+      "recall": 0.8839,
+      "f1": 0.9384,
+      "roc_auc": 0.9997,
+      "pr_auc": 0.9945,
+      "accuracy": 0.9942,
+      "threshold": 0.9896,
+      "TP": 99,
+      "FP": 0,
+      "FN": 13,
+      "TN": 2138,
+      "validation_pr_auc": 0.9944,
+      "parameters": 73218,
+      "over_seeds": {
+        "precision": {
+          "mean": 0.9905,
+          "std": 0.0076
+        },
+        "recall": {
+          "mean": 0.9077,
+          "std": 0.0223
+        },
+        "f1": {
+          "mean": 0.9471,
+          "std": 0.0087
+        },
+        "roc_auc": {
+          "mean": 0.9996,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 0.9934,
+          "std": 0.0008
+        }
+      }
+    },
+    {
+      "model": "transformer",
+      "label": "Transformer",
+      "precision": 0.9804,
+      "recall": 0.8929,
+      "f1": 0.9346,
+      "roc_auc": 0.9995,
+      "pr_auc": 0.9911,
+      "accuracy": 0.9938,
+      "threshold": 0.9735,
+      "TP": 100,
+      "FP": 2,
+      "FN": 12,
+      "TN": 2136,
+      "validation_pr_auc": 0.9934,
+      "parameters": 82241,
+      "over_seeds": {
+        "precision": {
+          "mean": 0.9785,
+          "std": 0.0184
+        },
+        "recall": {
+          "mean": 0.9137,
+          "std": 0.0234
+        },
+        "f1": {
+          "mean": 0.9446,
+          "std": 0.0071
+        },
+        "roc_auc": {
+          "mean": 0.9995,
+          "std": 0.0
+        },
+        "pr_auc": {
+          "mean": 0.9918,
+          "std": 0.0005
+        }
+      }
+    }
+  ]
+}
